@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cakes",
+    "name": "Cakes",
+    "description": "Layered celebration cakes, baked to order",
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800&q=80"
+  },
+  {
+    "id": "pastries",
+    "name": "Pastries",
+    "description": "Buttery, flaky, laminated by hand",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&q=80"
+  },
+  {
+    "id": "breads",
+    "name": "Breads",
+    "description": "Slow-fermented sourdough & artisan loaves",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&q=80"
+  },
+  {
+    "id": "cookies",
+    "name": "Cookies",
+    "description": "Small-batch, crisp-edged, chewy centre",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=800&q=80"
+  },
+  {
+    "id": "cupcakes",
+    "name": "Cupcakes",
+    "description": "Piped by hand, one at a time",
+    "image": "https://images.unsplash.com/photo-1587668178277-295251f900ce?w=800&q=80"
+  },
+  {
+    "id": "tarts",
+    "name": "Tarts & Pies",
+    "description": "Seasonal fruit, custard & chocolate",
+    "image": "https://images.unsplash.com/photo-1519915028121-7d3463d5b1ff?w=800&q=80"
+  }
+]

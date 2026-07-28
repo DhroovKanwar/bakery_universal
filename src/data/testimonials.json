@@ -1,0 +1,34 @@
+[
+  {
+    "id": "t1",
+    "name": "Amelia Hart",
+    "role": "Wedding client",
+    "rating": 5,
+    "quote": "Our wedding cake was the most talked-about part of the reception. Every layer was gone by the end of the night — I wish I'd ordered a spare.",
+    "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=80"
+  },
+  {
+    "id": "t2",
+    "name": "Daniel Cho",
+    "role": "Weekly regular",
+    "rating": 5,
+    "quote": "I've tried croissants across three countries and this is the first place that matches what I had in a tiny Parisian bakery on a side street.",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80"
+  },
+  {
+    "id": "t3",
+    "name": "Priya Nair",
+    "role": "Corporate events lead",
+    "rating": 5,
+    "quote": "We order the tart boxes for every quarterly review now. Presentation is flawless and they always arrive exactly on time.",
+    "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200&q=80"
+  },
+  {
+    "id": "t4",
+    "name": "Marcus Webb",
+    "role": "First-time customer",
+    "rating": 4,
+    "quote": "Ordered the sourdough on a whim and now it's a Saturday ritual. The crust alone is worth the trip across town.",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80"
+  }
+]
